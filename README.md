@@ -120,9 +120,7 @@ A data dashboard: CSV import, data cleaning, an API for metrics and charts with 
 ### `>_ Contact`
 
 [![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/enriquessribeiro)
-<!-- Add your LinkedIn here:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41)](https://www.linkedin.com/in/YOUR-USER)
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzAwRkY0MSIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMiAwaDIwYTIgMiAwIDAgMSAyIDJ2MjBhMiAyIDAgMCAxLTIgMkgyYTIgMiAwIDAgMS0yLTJWMmEyIDIgMCAwIDEgMi0yek0zLjYgOXYxMS40aDMuNlY5ek01LjQgMy4zYTIuMSAyLjEgMCAxIDAgMCA0LjIgMi4xIDIuMSAwIDAgMCAwLTQuMnpNOS40IDl2MTEuNEgxM3YtNS42YzAtMS41LjMtMi45IDIuMS0yLjlzMS44IDEuNyAxLjggM3Y1LjVoMy41di02LjNjMC0zLjEtLjctNS40LTQuMy01LjQtMS43IDAtMi44LjktMy4zIDEuOFY5eiIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/enriquessribeiro)
 
 <p align="center">
   <img src="./assets/farol-matrix.gif" width="100%" alt="There is no spoon. A lighthouse sweeps its beam through the falling green code." />
