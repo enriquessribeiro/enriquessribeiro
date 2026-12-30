@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Enrique Ribeiro — Welcome to my profile on GitHub." />
+  <img src="./assets/marinheiro-matrix.gif" width="100%" alt="Enrique Ribeiro — Welcome to my profile on GitHub. A sailor lights a cigarette on a dune while green code rains over the sea." />
 </p>
 
 ### `>_ About Me`
@@ -125,9 +125,5 @@ A data dashboard: CSV import, data cleaning, an API for metrics and charts with 
 -->
 
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="There is no spoon." />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/enriquessribeiro/enriquessribeiro/output/snake-matrix.svg" width="80%" alt="Contribution snake" />
+  <img src="./assets/farol-matrix.gif" width="100%" alt="There is no spoon. A lighthouse sweeps its beam through the falling green code." />
 </p>
